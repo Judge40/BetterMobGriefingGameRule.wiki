@@ -26,3 +26,7 @@
 
 #### Zombie
 - Destruction of doors to reach target entity.
+
+#### Misc - Effects common between entity types
+- Destruction of Farmland block when landing on it from height.
+- Loot pickup
