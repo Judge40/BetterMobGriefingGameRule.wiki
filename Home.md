@@ -30,4 +30,5 @@
 #### Misc - Effects common between entity types
 - Destruction of Farmland block when landing on it from height.
 - Loot pickup
-Note that control of Farmland destruction and loot pickup is not currently handled by this mob.
+
+Note: control of Farmland destruction and loot pickup is not currently handled by this mob.
